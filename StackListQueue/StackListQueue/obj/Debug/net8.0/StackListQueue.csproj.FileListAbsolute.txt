@@ -1,0 +1,14 @@
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\bin\Debug\net8.0\StackListQueue.exe
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\bin\Debug\net8.0\StackListQueue.deps.json
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\bin\Debug\net8.0\StackListQueue.runtimeconfig.json
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\bin\Debug\net8.0\StackListQueue.dll
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\bin\Debug\net8.0\StackListQueue.pdb
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.AssemblyInfoInputs.cache
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.AssemblyInfo.cs
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.csproj.CoreCompileInputs.cache
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.dll
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\refint\StackListQueue.dll
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.pdb
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\StackListQueue.genruntimeconfig.cache
+C:\Users\daeha\OneDrive\문서\unityC#\StackListQueue\StackListQueue\obj\Debug\net8.0\ref\StackListQueue.dll
